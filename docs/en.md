@@ -5,7 +5,7 @@ s-Series) in Gladys through its **local API**: no cloud, no account,
 straight on your network.
 
 > **Unofficial API, never tested with a real station.**
-> Not affiliated with TechnoVE. The integration talks to the local API of the station like the
+> TechnoVE and its logo are trademarks of TechnoVE inc. This integration is unofficial, is not affiliated with TechnoVE and is not endorsed or sponsored by TechnoVE inc. The integration talks to the local API of the station like the
 > python-technove library (used by Home Assistant). TechnoVE may change it
 > without notice.
 

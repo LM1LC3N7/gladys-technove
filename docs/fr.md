@@ -5,7 +5,7 @@ s-Series) dans Gladys, par son **API locale** : sans cloud, sans compte,
 directement sur votre réseau.
 
 > **API non officielle, module jamais testé avec une vraie borne.**
-> Sans lien avec TechnoVE. Il parle à l'API locale de la borne comme la bibliothèque python-technove
+> TechnoVE et son logo sont des marques de TechnoVE inc. Cette intégration est non officielle, sans lien avec TechnoVE ni approuvée par TechnoVE inc. Il parle à l'API locale de la borne comme la bibliothèque python-technove
 > (utilisée par Home Assistant). TechnoVE peut la changer sans prévenir.
 
 ## Ce que vous obtenez

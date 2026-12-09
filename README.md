@@ -5,7 +5,7 @@
 connector and charging state, power (estimated), current, voltages, energy
 of the session, maximum current and load sharing (read only); start, stop
 and the maximum current behind an off-by-default option. **Unofficial API,
-never tested with a real station. Not affiliated with TechnoVE.**
+never tested with a real station.** TechnoVE and its logo are trademarks of TechnoVE inc. This integration is unofficial, is not affiliated with TechnoVE and is not endorsed or sponsored by TechnoVE inc.
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 

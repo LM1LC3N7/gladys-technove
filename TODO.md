@@ -172,3 +172,4 @@ up to date at the end of every milestone.
 - **Not checked here (PIPELINE step 1, main session)**: duplicates in the
   store, the core and the forum were checked when the batch was reserved
   (post #262). No Docker on this PC: the image was not built locally.
+- Official logo (rule of Louis 2026-12-05): permitted. Logo = LogoTechnoVE-2.png (black version) of the header of https://technove.ca; no brand rule or terms page found (only /privacy-policy/). Owner read there: TechnoVE inc.
